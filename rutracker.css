@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           RuTracker mobile
 @namespace      github.com/FunnyROGER2/rcss
-@version        1.0.2
+@version        1.0.3
 @description    Мобильная вёрстка RuTracker: главная, поиск, раздел и тема
 @author         FunnyROGER2
 @homepageURL    https://github.com/FunnyROGER2/rcss
@@ -166,6 +166,25 @@
     font-size: 18px !important;
   }
 
+  #search-text,
+  #search-text-guest,
+  #search-f-text,
+  #quick-search input[type="text"],
+  #quick-search-guest input[type="text"],
+  #search-f-form input[type="text"] {
+    min-height: 58px !important;
+    padding: 14px 14px !important;
+    font-size: 22px !important;
+    line-height: 1.3 !important;
+  }
+
+  #search-menu,
+  #quick-search select,
+  #quick-search-guest select {
+    min-height: 58px !important;
+    font-size: 22px !important;
+  }
+
   #search-submit,
   #tr-submit-btn,
   #top-login-btn,
@@ -187,6 +206,13 @@
     box-sizing: border-box !important;
     font-size: 18px !important;
     line-height: 1.3 !important;
+  }
+
+  #search-submit,
+  #quick-search input[type="submit"],
+  #quick-search-guest input[type="submit"] {
+    min-height: 58px !important;
+    font-size: 22px !important;
   }
 
   .topmenu td.tRight,
@@ -411,6 +437,13 @@
     margin-top: 4px !important;
     padding: 8px 0 !important;
     font-size: 17px !important;
+  }
+
+  #tor-tbl td.tor-size,
+  #tor-tbl td.tor-size a,
+  #tor-tbl a.tr-dl {
+    font-size: 22px !important;
+    line-height: 1.35 !important;
   }
 
   /* пагинация */
@@ -791,7 +824,8 @@
     display: inline-block !important;
     margin-top: 4px !important;
     padding: 6px 0 !important;
-    font-size: 17px !important;
+    font-size: 22px !important;
+    line-height: 1.35 !important;
   }
 
   table.vf-table td.topicSep,
